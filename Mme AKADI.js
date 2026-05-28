@@ -73,7 +73,7 @@ function sendProductWhatsapp(action, name, price){
     let phone = "22997736670"; // 🔴 Numéro de Mme AKADI
 
     let message =
-`Bonjour Maison KADI & Fils 👋
+`Bonjour Arikè ayélabola store 👋
 
 Je souhaite ${action} l'article suivant :
 
@@ -104,7 +104,7 @@ function sendCartWhatsapp(){
     });
 
     let message =
-`Bonjour Maison KADI & Fils 👋
+`Bonjour Arikè ayélabola store 👋
 
 Je souhaite commander les articles suivants :
 
